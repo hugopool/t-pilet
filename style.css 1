@@ -1,0 +1,165 @@
+/*TAUST*/
+body{
+    margin: 0;
+    background: url('https://webcms.tpilet.ee/static/taustapilt.jpg') center/cover no-repeat fixed
+}
+/*LOGO*/
+.site-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 7px 40px;
+    background: #ffffff;
+    border-bottom: 1px solid #ffffff
+}
+/*NAVIGATSIOON*/
+.site-header nav a{
+color: #ddd;
+text-decoration: none;
+margin: 0 10px;
+font-weight: normal;
+font-family: sans-serif;
+line-height: 95px;
+font-size: 18px;
+}
+/*NAVIGATSIOON (AKTIIVNE)*/
+.site-header nav a.active{
+    color: #ff0000;
+    border-bottom: 2px solid #ff0000;
+    font-weight: bold;
+}
+/*TEL JA EMAIL + KEELED*/
+.header-right{
+display:flex;
+align-items: center;
+justify-content: center;
+gap: 15px;
+}
+/*TEL JA EMAIL*/
+.header-right-span{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: center;
+    border-right: 1px solid #3f3f3f;
+    height: 70px;
+    padding-right: 20px;
+    color: #737171
+}
+/*KEELED*/
+.langs a{
+    margin-left: 15px;
+    text-decoration: none;
+    color: #737171;
+    font-family: sans-serif;
+    font-size: 18px;
+}
+/*KEELED (AKTIIVNE)*/
+.langs a.active{
+    color: #ff5000;
+    border-bottom: 2px solid #ff5000;
+    font-weight: bold;
+}
+.hero {
+    display: flex;
+    justify-content: center;
+    box-sizing: border-box;
+    background: #ffffff;
+    margin: 50px 560px;
+    padding: 1px 0px;
+    border: 30px;
+}
+/*TABS*/
+.tabs button{
+    flex: 1;
+    padding: 15px 53.5px;
+    margin: 0px 0px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-weight: bold;
+    border-bottom: 1px solid #949292;
+    color: #9b9b9b
+}
+/*TABS (AKTIIVNE)*/
+.tabs button.active{
+    border-bottom: 2px solid #ff5000;
+    color:#ff5000;
+    border-width: 3px;
+    font-weight: bold;
+}
+/*FORMS*/
+form input{
+display: flex;
+flex-direction: column;
+padding: 17px 99px;
+border: 1px;
+border-bottom: 2px solid #a4a4a4;
+border-width: 0.5px;
+font-size: 16px;
+}
+/*POPULAARSED SUUNAD ÜLDINE*/
+.popular {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+/*POPULAARSED SUUNAD*/
+.popular h3{
+    margin: 10px 0px 0px;
+    padding: 20px 80px;
+    font-size: 16px;
+    background: #efefef;
+    letter-spacing: 2px;
+    font-family: sans-serif;
+    font-weight: 500;
+    color: #272727;
+}
+/*POPULAARSED SUUNAD (VALIKUD)*/
+.popular ul{
+    font-family: sans-serif;
+    font-size: 14px;
+    color: #949292;
+    padding: 15px 70px 40px;
+    margin: -20px 0px 0px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    list-style: none;
+    background: #efefef;
+}
+.nupp {
+    background: #ff7b00;
+    border-radius: 4px;
+    border: 0px solid;
+    color: #ffffff;
+    display: flex;
+    padding: 18px 50px 18px;
+    margin: 20px 95px 10px;
+    font-weight: 700;
+    font-family: sans-serif;
+    letter-spacing: 1px;
+    font-size: 16px;
+}
+.osta {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    margin: 52px 0px 40px;
+    color: #272727;
+    font-size: 36px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    font-family: sans-serif;
+}
+.kast {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    background-color: #ff5000;
+
+
+}
